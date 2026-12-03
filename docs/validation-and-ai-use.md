@@ -22,4 +22,23 @@ The consumer-spending test is recorded in `docs/locked-changed-input-record.md`.
 
 ## Current status
 
-The dashboard can generate the guarded prompt. The student must complete the final source-excerpt review in Purdue GenAI Studio and document the resulting validation decision before submission.
+### Completed review — Target operating cash flow
+
+**Source:** [Target 2025 Form 10-K, cash-flow statement](https://corporate.target.com/investors/annual/2025-annual-report/10-k-report/10-k-part-ii/item-8-financial-statements-and-supplementary-data)
+
+**Source excerpt:**
+
+> Cash flows provided by operating activities were $6.6 billion in 2025 compared with $7.4 billion in 2024.
+
+**Exact prompt:**
+
+> Analyze only the following excerpt. List up to three claims about consumer demand, inventory, costs, or supply-chain risk. Quote the supporting phrase for each claim. Do not estimate numbers or offer investment advice. Flag uncertainty.
+>
+> SOURCE EXCERPT:
+> Cash flows provided by operating activities were $6.6 billion in 2025 compared with $7.4 billion in 2024.
+
+**Purdue GenAI Studio output:**
+
+> Based on the excerpt provided, no claims can be made regarding consumer demand, inventory, costs, or supply-chain risk. The text contains only a comparison of operating cash flows between 2025 and 2024.
+
+**Validation decision: accepted.** The output is appropriately limited to the evidence supplied. It does not make an unsupported explanation for the decline in operating cash flow, estimate any values, or make an investment recommendation. This review demonstrates the guard working as intended: when the source cannot support a requested risk claim, the system identifies that limitation rather than inventing one.
