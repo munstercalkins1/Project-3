@@ -15,4 +15,8 @@
 
 ## After the run
 
-_Complete only after the dashboard scenario has been run and the output has been captured._
+- **Dashboard inputs:** Consumer spending change = -10%; inflation shock = 0%.
+- **Observed outputs:** Walmart score = 79/100; Target score = 63/100; recommended allocation = 70% Walmart / 30% Target.
+- **Observed decision effect:** **Revise — defensive allocation only.** The dashboard keeps the larger allocation in Walmart and requires the committee to reconsider approval if projected margins or cash flow fall below the stated floor.
+- **Prediction reconciliation:** The result supports the predicted direction: both scores fell from the base case, and Target fell more than Walmart.
+- **Failure diagnosis / limitation:** These are prototype outputs driven by illustrative inputs and a transparent scoring rule. Replace the baseline metrics and scenario sensitivities with cited, as-of-date evidence before using this result in the final decision memo.
