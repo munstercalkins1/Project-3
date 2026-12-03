@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Walmart vs. Target retail resilience investment dashboard" />
+  <title>Retail Resilience | Walmart vs. Target</title>
+  <style>
+    :root { --ink:#12233f; --navy:#0b1f3a; --blue:#2563eb; --sky:#dbeafe; --paper:#f6f8fc; --card:#fff; --muted:#60708a; --green:#087f5b; --red:#c2410c; --line:#dce3ef; }
+    * { box-sizing:border-box; } body { margin:0; font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; background:var(--paper); color:var(--ink); font-size:16px; }
+    .hero { background:linear-gradient(122deg,#07182e 0%,#143b77 65%,#0e7490 150%); color:#fff; padding:48px max(24px,calc((100vw - 1180px)/2)); }
+    .eyebrow { color:#8ad7ef; font-size:.78rem; font-weight:800; letter-spacing:.14em; text-transform:uppercase; } h1 { max-width:780px; margin:10px 0 12px; font-size:clamp(2.1rem,5vw,4.2rem); line-height:1.03; letter-spacing:-.045em; } .hero p { max-width:720px; margin:0; color:#d8e7ff; font-size:1.12rem; line-height:1.55; }
+    .disclaimer { margin-top:22px; display:inline-block; border:1px solid #7195c5; border-radius:999px; padding:8px 12px; color:#dcecff; font-size:.82rem; }
+    main { max-width:1180px; margin:0 auto; padding:32px 24px 72px; } .section-title { margin:0 0 8px; font-size:1.45rem; letter-spacing:-.025em; } .sub { color:var(--muted); margin:0 0 18px; line-height:1.45; }
+    .grid { display:grid; gap:18px; } .kpis { grid-template-columns:repeat(4,1fr); } .two { grid-template-columns:1.1fr .9fr; margin-top:28px; } .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:20px; box-shadow:0 8px 25px rgba(18,35,63,.05); } .metric label, .label { color:var(--muted); font-weight:700; font-size:.78rem; letter-spacing:.05em; text-transform:uppercase; } .metric strong { display:block; margin-top:7px; font-size:1.6rem; letter-spacing:-.04em; } .metric span { color:var(--green); font-size:.82rem; font-weight:700; }
+    .companies { grid-template-columns:1fr 1fr; } .company h3 { margin:0; font-size:1.25rem; } .ticker { color:var(--blue); font-weight:800; font-size:.85rem; } .score { font-size:3.2rem; letter-spacing:-.08em; margin:12px 0 0; } .score small { color:var(--muted); font-size:.88rem; letter-spacing:0; } .bar { height:9px; border-radius:99px; background:#e7edf7; overflow:hidden; margin:14px 0 16px; }.fill { height:100%; background:linear-gradient(90deg,#2563eb,#22c55e); border-radius:99px; }
+    table { border-collapse:collapse; width:100%; margin-top:6px; font-size:.91rem; } th,td { padding:10px 4px; border-bottom:1px solid var(--line); text-align:right; } th:first-child,td:first-child { text-align:left; } th { color:var(--muted); font-size:.73rem; letter-spacing:.04em; text-transform:uppercase; } .winner { color:var(--green); font-weight:800; }
+    .controls { display:grid; gap:15px; } .control { border:1px solid var(--line); border-radius:12px; padding:13px; }.control-head { display:flex; justify-content:space-between; gap:12px; font-weight:750; } input[type=range] { width:100%; accent-color:var(--blue); margin:12px 0 2px; } .value { color:var(--blue); font-variant-numeric:tabular-nums; } .result { border-radius:14px; padding:18px; margin-top:18px; background:#edf7f3; border:1px solid #bce6d4; } .result h3 { margin:0 0 7px; color:#075c43; }.result p { margin:0; line-height:1.5; }
+    textarea { width:100%; min-height:120px; resize:vertical; padding:12px; border-radius:10px; border:1px solid var(--line); font:inherit; line-height:1.45; } button { border:0; border-radius:9px; padding:11px 14px; font:inherit; font-weight:800; background:var(--blue); color:#fff; cursor:pointer; margin-top:10px; } button:hover { background:#1d4ed8; } .ai-output { margin-top:12px; display:none; background:#f0f7ff; border-left:4px solid var(--blue); padding:13px; border-radius:0 9px 9px 0; line-height:1.45; white-space:pre-wrap; } .checklist { padding-left:19px; line-height:1.75; margin:7px 0 0; } footer { text-align:center; color:var(--muted); font-size:.84rem; padding-top:30px; }
+    @media(max-width:780px){ .kpis,.two,.companies { grid-template-columns:1fr; } .hero { padding-top:38px; padding-bottom:38px; } main { padding-left:16px; padding-right:16px; } }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="eyebrow">FIN 390 · Integrated Financial Analysis System</div>
+    <h1>Retail Resilience Dashboard</h1>
+    <p>Compare Walmart and Target under changing consumer-spending and inflation assumptions, then make a disciplined portfolio recommendation.</p>
+    <div class="disclaimer">AI disclosure: AI supports risk review only. Analysis and decision are mine. Education—not investment advice.</div>
+  </header>
+  <main>
+    <section aria-labelledby="committee-title">
+      <h2 id="committee-title" class="section-title">Committee snapshot</h2>
+      <p class="sub">Illustrative baseline inputs for project development. Replace these with cited, as-of-date financial data before submission.</p>
+      <div class="grid kpis">
+        <article class="card metric"><label>System status</label><strong id="status">Approve</strong><span>with monitoring triggers</span></article>
+        <article class="card metric"><label>Recommended WMT</label><strong id="wmtWeight">65%</strong><span>defensive overweight</span></article>
+        <article class="card metric"><label>Recommended TGT</label><strong id="tgtWeight">35%</strong><span>selective exposure</span></article>
+        <article class="card metric"><label>Scenario</label><strong id="scenarioLabel">Base</strong><span>adjust below</span></article>
+      </div>
+    </section>
+
+    <section class="grid companies" style="margin-top:28px" aria-label="Company scorecards">
+      <article class="card company"><span class="ticker">WMT</span><h3>Walmart</h3><div class="score" id="wmtScore">82 <small>/ 100</small></div><div class="bar"><div class="fill" id="wmtBar" style="width:82%"></div></div><p class="sub">Stronger defensive profile: grocery mix, scale, and resilient necessities demand.</p></article>
+      <article class="card company"><span class="ticker">TGT</span><h3>Target</h3><div class="score" id="tgtScore">70 <small>/ 100</small></div><div class="bar"><div class="fill" id="tgtBar" style="width:70%"></div></div><p class="sub">Higher discretionary exposure: potential upside, but more sensitivity to spending pressure.</p></article>
+    </section>
+
+    <section class="grid two">
+      <article class="card">
+        <h2 class="section-title">Finance comparison</h2>
+        <p class="sub">Use this table for the corporate-finance portion of the project. Update figures from annual reports or trusted financial data.</p>
+        <table><thead><tr><th>Metric</th><th>Walmart</th><th>Target</th><th>Read-through</th></tr></thead><tbody>
+          <tr><td>Revenue growth</td><td>5.0%</td><td>2.5%</td><td class="winner">Walmart</td></tr>
+          <tr><td>Operating margin</td><td>4.2%</td><td>5.3%</td><td class="winner">Target</td></tr>
+          <tr><td>Debt / operating cash flow</td><td>1.5x</td><td>1.8x</td><td class="winner">Walmart</td></tr>
+          <tr><td>Discretionary-sales exposure</td><td>Lower</td><td>Higher</td><td class="winner">Walmart</td></tr>
+          <tr><td>Illustrative valuation score</td><td>78</td><td>70</td><td class="winner">Walmart</td></tr>
+        </tbody></table>
+      </article>
+      <article class="card">
+        <h2 class="section-title">Scenario engine</h2>
+        <p class="sub">Material shared inputs change projected company performance and the investment allocation.</p>
+        <div class="controls">
+          <div class="control"><div class="control-head"><span>Consumer spending change</span><span class="value" id="spendValue">0%</span></div><input id="spend" type="range" min="-20" max="10" value="0" step="1" aria-label="Consumer spending change" /></div>
+          <div class="control"><div class="control-head"><span>Inflation shock</span><span class="value" id="inflationValue">0%</span></div><input id="inflation" type="range" min="0" max="15" value="0" step="1" aria-label="Inflation shock" /></div>
+        </div>
+        <div class="result"><h3 id="decision">Approve — overweight Walmart</h3><p id="decisionText">In the base case, Walmart's more defensive mix earns the larger allocation. Monitor margins and Target's discretionary-sales recovery.</p></div>
+      </article>
+    </section>
+
+    <section class="grid two">
+      <article class="card">
+        <h2 class="section-title">AI risk-review workspace</h2>
+        <p class="sub">Paste a cited annual-report or earnings-call excerpt. This creates a validation record: source → AI claim → your decision.</p>
+        <label class="label" for="excerpt">Source excerpt</label>
+        <textarea id="excerpt" placeholder="Paste a short risk-factor or earnings-call excerpt here…"></textarea>
+        <button id="buildPrompt">Create validation prompt</button>
+        <div class="ai-output" id="promptOutput"></div>
+        <p class="sub" style="margin:12px 0 0">Copy this prompt into Purdue GenAI Studio, paste its response into <code>docs/validation-and-ai-use.md</code>, and record whether you accepted, corrected, or rejected each claim.</p>
+      </article>
+      <article class="card">
+        <h2 class="section-title">Submission checklist</h2>
+        <ul class="checklist">
+          <li>Replace all illustrative figures with cited, as-of-date data.</li>
+          <li>Document one AI-off prediction before the changed-input run.</li>
+          <li>Run a cross-component test: stress both companies with the same shock.</li>
+          <li>Write the two-part committee recommendation and reversal triggers.</li>
+          <li>Record the AI component, prompt, output, guard, and correction.</li>
+          <li>Capture visible output for the README, memo, and video demonstration.</li>
+        </ul>
+      </article>
+    </section>
+    <footer>Retail Resilience Dashboard · WMT vs. TGT · Educational capstone prototype</footer>
+  </main>
+  <script>
+    const $ = id => document.getElementById(id);
+    const spend = $('spend'), inflation = $('inflation');
+    function update(){
+      const s = Number(spend.value), i = Number(inflation.value);
+      const wScore = Math.max(42, Math.min(92, Math.round(82 + s*.35 - i*.42)));
+      const tScore = Math.max(34, Math.min(88, Math.round(70 + s*.75 - i*.62)));
+      let wWeight = Math.round(Math.max(25, Math.min(85, 50 + (wScore-tScore)*1.25)));
+      let tWeight = 100-wWeight;
+      $('spendValue').textContent = `${s > 0 ? '+' : ''}${s}%`;
+      $('inflationValue').textContent = `${i}%`;
+      $('wmtScore').innerHTML = `${wScore} <small>/ 100</small>`; $('tgtScore').innerHTML = `${tScore} <small>/ 100</small>`;
+      $('wmtBar').style.width = `${wScore}%`; $('tgtBar').style.width = `${tScore}%`;
+      $('wmtWeight').textContent = `${wWeight}%`; $('tgtWeight').textContent = `${tWeight}%`;
+      const stress = s <= -10 || i >= 10;
+      $('scenarioLabel').textContent = stress ? 'Stress' : (s || i ? 'Adjusted' : 'Base');
+      if(stress){ $('status').textContent = 'Revise'; $('decision').textContent = 'Revise — defensive allocation only'; $('decisionText').textContent = `Under this stress case, keep Walmart at ${wWeight}% and Target at ${tWeight}%. The committee should reconsider approval if projected margins or cash flow fall below its stated floor.`; }
+      else { $('status').textContent = 'Approve'; $('decision').textContent = `Approve — ${wWeight}% Walmart / ${tWeight}% Target`; $('decisionText').textContent = `The scenario supports an overweight to Walmart. A ${s}% spending change and ${i}% inflation shock produce the displayed scores and allocation.`; }
+    }
+    spend.addEventListener('input', update); inflation.addEventListener('input', update); update();
+    $('buildPrompt').addEventListener('click', () => { const x = $('excerpt').value.trim(); const out = $('promptOutput'); out.style.display='block'; out.textContent = x ? `PROMPT FOR GENAI STUDIO\n\nAnalyze only the following excerpt. List up to three claims about consumer demand, inventory, costs, or supply-chain risk. Quote the supporting phrase for each claim. Do not estimate numbers or offer investment advice. Flag uncertainty.\n\nSOURCE EXCERPT:\n${x}` : 'Paste a source excerpt first. Use only a short, cited passage from an annual report or earnings-call transcript.'; });
+  </script>
+</body>
+</html>
