@@ -4,7 +4,7 @@ Complete the blank fields after recording and uploading. Every repository/docume
 
 | Item | Link / status | Notes |
 | --- | --- | --- |
-| GitHub repository | **ADD GITHUB URL** | Grant instructional-team access if private. |
+| GitHub repository | **ADD GITHUB URL** | Grant instructional-team access if private; confirm access below. |
 | README | `README.md` | Includes setup/run instructions and repository map. |
 | Visible executed output | `docs/executed-output.md` | Also add a dashboard screenshot showing inputs, as-of date, and output. |
 | Decision memo | `docs/decision-memo.md` | Attach same Markdown file in Brightspace. |
@@ -12,18 +12,35 @@ Complete the blank fields after recording and uploading. Every repository/docume
 | Locked changed-input record | `docs/locked-changed-input-record.md` | Included in validation evidence. |
 | Launch-post draft | `docs/launch-post.md` | Required draft; publishing is optional. |
 | AI component pointer | `app.py` → `guarded_prompt` and `/api/ai-risk` | Validation: `docs/validation-and-ai-use.md`. |
-| Video 1 | **ADD YOUTUBE LINK** | Max 6:00; research evolution and AI check. |
+| Video 1 | **ADD YOUTUBE LINK** | Title: **ADD TITLE**; actual duration: **ADD MM:SS**; max 6:00. |
 | Video 1 transcript | `docs/transcript-video-1.txt` | Record this script verbatim or correct it to match the final recording. |
-| Video 2 | **ADD YOUTUBE LINK** | Max 10:00; code walkthrough. |
+| Video 2 | **ADD YOUTUBE LINK** | Title: **ADD TITLE**; actual duration: **ADD MM:SS**; max 10:00. |
 | Video 2 transcript | `docs/transcript-video-2.txt` | Record this script verbatim or correct it to match the final recording. |
-| Video 3 | **ADD YOUTUBE LINK** | Max 8:00; opens with live system. |
+| Video 3 | **ADD YOUTUBE LINK** | Title: **ADD TITLE**; actual duration: **ADD MM:SS**; opens with live demo; max 8:00. |
 | Video 3 transcript | `docs/transcript-video-3.txt` | Record this script verbatim or correct it to match the final recording. |
 | Optional deployed-output URL | https://retail-resilience-dashboard-fin390.greatloon.chatgpt.site | Private course prototype; confirm required access before submitting. |
+
+## Access confirmation
+
+- [ ] Repository is public **or** the instructional team has been granted access.
+- [ ] Each YouTube video is Unlisted or Public, never Private, and opens while logged out.
+- [ ] The deployed-output link opens for the instructional team, or the visible executed-output report and screenshot are in the repository.
+
+## Video timestamp index
+
+| Video | Required moment | Timestamp |
+| --- | --- | --- |
+| Video 1 | Pre-run prediction / changed-input record | **ADD MM:SS** |
+| Video 1 | Purdue AI output and validation decision | **ADD MM:SS** |
+| Video 2 | Local app starts and dashboard runs | **ADD MM:SS** |
+| Video 2 | Scenario test and limitation | **ADD MM:SS** |
+| Video 3 | Live dashboard demo at opening | **ADD MM:SS** |
+| Video 3 | Recommendation, reversal triggers, and committee ask | **ADD MM:SS** |
 
 ## Final Brightspace attachments
 
 - `docs/decision-memo.md`
 - `docs/validation-and-ai-use.md`
-- `docs/launch-post.md` if requested by the assignment
+- `docs/launch-post.md`
 - Corrected transcript files for all three videos
 - Required submission manifest / links

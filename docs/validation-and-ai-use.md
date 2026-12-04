@@ -6,6 +6,8 @@
 
 **Access route:** Purdue GenAI Studio (manual protocol).
 
+**Named tool and interaction:** Purdue GenAI Studio chat interface; interaction date: December 3, 2026. Before final submission, enter the exact model name and version displayed in the Purdue chat interface here: **MODEL / VERSION: ADD FROM PURDUE CHAT**.
+
 **Guard:** The model must quote the supporting source phrase for each claim, identify uncertainty, and must not estimate numbers or give investment advice.
 
 ## Required final evidence

@@ -1,5 +1,9 @@
 # Retail Resilience Dashboard
 
+**AI announcement:** AI was used for documented risk-text review and development support. The analysis and decision are mine.
+
+**Education, not investment advice.**
+
 FIN 390 capstone prototype comparing Walmart (WMT) and Target (TGT) under a consumer-spending and inflation scenario. The dashboard is educational decision support, not investment advice.
 
 ## Decision and intended user

@@ -1,5 +1,7 @@
 # Visible Executed Output
 
+**As-of date for baseline company data:** January 31, 2026.
+
 **Run configuration:** Consumer spending change = -10%; inflation shock = 0%.
 
 | Output | Result |

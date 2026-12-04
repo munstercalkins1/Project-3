@@ -1,5 +1,9 @@
 # Retail Resilience Committee Memo
 
+**AI announcement:** AI was used for documented risk-text review and development support. The analysis and decision are mine.
+
+**Education, not investment advice.**
+
 ## Decision requested
 
 Approve the dashboard for **educational decision support only**, subject to the model limitations and monitoring triggers below. The current prototype favors Walmart over Target in the consumer-spending stress scenario; it does not make a personalized investment recommendation.
