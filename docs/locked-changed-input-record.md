@@ -2,7 +2,8 @@
 
 ## Before the run
 
-- **Date:** 2026-12-03
+- **Timestamp:** 2026-12-03T10:37:25-05:00
+- **Immutable pre-run commit:** `edc4fc69ad78e1c2acb99d9f9270dfd911a6c493` — `Record pre-run spending scenario prediction`
 - **Material input:** Consumer spending change
 - **Old value:** 0%
 - **New value:** -10%
@@ -15,6 +16,7 @@
 
 ## After the run
 
+- **Result commit:** `8e7c032a86cd94ad3f2399103971a63cd9a9d727` at 2026-12-03T10:38:25-05:00 — `Record consumer spending scenario result`
 - **Dashboard inputs:** Consumer spending change = -10%; inflation shock = 0%.
 - **Observed outputs:** Walmart score = 79/100; Target score = 63/100; recommended allocation = 70% Walmart / 30% Target.
 - **Observed decision effect:** **Revise — defensive allocation only.** The dashboard keeps the larger allocation in Walmart and requires the committee to reconsider approval if projected margins or cash flow fall below the stated floor.

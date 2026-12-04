@@ -1,5 +1,7 @@
 # Validation and AI Use Record
 
+**As-of boundary:** Baseline company data uses fiscal years ended January 31, 2026. The source and interaction evidence below are frozen as recorded on December 3, 2026; see `docs/data-sources.md` for the full source list.
+
 ## AI component
 
 **Purpose:** Review a short, cited passage from a Walmart or Target annual report / earnings-call transcript for claims about consumer demand, inventory, costs, or supply-chain risk.

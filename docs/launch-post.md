@@ -1,5 +1,9 @@
 # I Built a Retail Resilience Dashboard to Test Walmart vs. Target
 
+**AI announcement:** AI was used for documented risk-text review and development support. The analysis and decision are mine.
+
+**Education, not investment advice.**
+
 When consumer spending weakens, investors often ask a deceptively simple question: which retailer is more likely to hold up? I built the Retail Resilience Dashboard to make that question concrete. The prototype compares Walmart and Target using a small set of company financial measures, then connects a shared economic assumption—consumer spending—to a portfolio decision.
 
 The dashboard is not a stock-tip machine. It is an educational decision-support tool designed for a committee-style discussion. Its job is to make the logic visible: show the financial evidence, state the assumptions, test a downside scenario, and make clear what would reverse the conclusion.
