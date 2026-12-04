@@ -1,0 +1,13 @@
+AI was used for documented risk-text review and development support. The analysis and decision are mine. This is education, not investment advice.
+
+This is the Retail Resilience Dashboard codebase. The README explains the decision question, how to run the Python application, the repository map, data sources, and limitations. I start the application with python app.py and open the local address shown in the terminal.
+
+The dashboard interface is in dist/index.html. It displays baseline financial comparisons for Walmart and Target and has two scenario inputs: consumer spending change and inflation shock. The financial data and primary source links are documented in docs/data-sources.md.
+
+The Python web application is app.py. The key function is scenario_result. It begins from a baseline score for each company. A weaker consumer-spending assumption has a larger negative effect on Target's score than Walmart's score in this classroom model. Inflation also reduces both scores. The difference between the scores changes the suggested portfolio weight.
+
+For the changed-input test, I set consumer spending to negative ten percent and inflation to zero. The system produced Walmart at 79 out of 100, Target at 63 out of 100, and a 70 percent Walmart and 30 percent Target allocation. Because that is a stress condition, the system status is revise, defensive allocation only. The before-and-after prediction and result are preserved in the locked changed-input record.
+
+The app also contains the AI guard. The guarded_prompt function asks Purdue GenAI Studio to use only the supplied excerpt, quote its support, flag uncertainty, and avoid invented estimates or investment advice. The manual protocol is documented in validation-and-ai-use.md. In the completed check, the AI correctly refused to infer consumer-demand or supply-chain risk from a narrow operating-cash-flow comparison.
+
+The largest limitation is that the scenario coefficients are assumptions, not an estimated causal forecasting model. The system makes its assumptions visible so a committee can revise them rather than treating the output as certain.

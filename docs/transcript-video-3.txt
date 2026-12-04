@@ -1,0 +1,13 @@
+AI was used for documented risk-text review and development support. The analysis and decision are mine. This is education, not investment advice.
+
+I am opening the Retail Resilience Dashboard live. The decision is whether a committee should approve a Walmart and Target retail allocation under weaker consumer spending.
+
+I am setting consumer spending to negative ten percent and leaving inflation at zero. The system now shows a Walmart score of 79, a Target score of 63, and an allocation of 70 percent Walmart and 30 percent Target. The system status is revise, defensive allocation only.
+
+My recommendation is not a blind purchase recommendation. I recommend that the committee approve this as an educational decision-support system, with a defensive Walmart overweight in this stress scenario and clear monitoring triggers. Walmart reported stronger revenue growth and a lower debt-to-operating-cash-flow ratio in the selected fiscal-year data. Target had a higher operating margin, but the model treats its discretionary exposure as more vulnerable when consumer spending falls.
+
+The strongest evidence is documented in the data-sources file: company-reported revenue, operating income, operating cash flow, and debt. The changed-input test connects the company analysis to the portfolio decision. When the shared consumer-spending input weakens, both scores fall, Target falls more in this model, and the allocation changes.
+
+The system cannot establish a stock price target, prove the future path of consumer spending, or make a causal forecast from one stress scenario. The committee should revisit the conclusion if Walmart's margins or operating cash flow deteriorate materially, or if Target's discretionary-sales recovery is stronger than the model assumes.
+
+My committee ask is to approve the system for educational decision support after reviewing the stated inputs, sources, and limitations. If those monitoring triggers occur, the committee should revise the system and rerun the analysis.

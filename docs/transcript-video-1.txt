@@ -1,0 +1,11 @@
+AI was used for documented risk-text review and development support. The analysis and decision are mine. This is education, not investment advice.
+
+This project asks: if consumer spending weakens, should a retail allocation favor Walmart, Target, or neither? Before the stress test, I predicted that both companies could be affected, but Target might be affected more because it has more exposure to nonessential purchases.
+
+I recorded that prediction before the run. I then changed consumer spending from zero percent to negative ten percent and held inflation at zero. The result was a Walmart score of 79, a Target score of 63, and a proposed allocation of 70 percent Walmart and 30 percent Target. The system status was revise, defensive allocation only. This supported the direction of my prediction, but it is a classroom prototype rather than a forecast.
+
+I also checked one AI output. I used a Target annual-report excerpt that compared operating cash flow in 2025 and 2024. The prompt told Purdue GenAI Studio to identify only evidence-supported claims about consumer demand, inventory, costs, or supply-chain risk, quote its support, flag uncertainty, and avoid investment advice.
+
+The AI responded that the excerpt did not support claims about those risks because it only compared operating cash flow between two years. I accepted that output. It did not invent an explanation for the change, and that was the correct result. This demonstrates the guard: the system identifies when the source is not enough rather than making up a causal story.
+
+The main limitation is that the scenario coefficients are transparent classroom assumptions. Before real-world use, I would test those sensitivities with more evidence and update the financial data.
