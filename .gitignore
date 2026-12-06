@@ -5,3 +5,4 @@ venv/
 .venv/
 *.log
 docs/*.mp4
+docs/caption-*.vtt

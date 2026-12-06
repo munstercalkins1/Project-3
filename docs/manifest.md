@@ -32,10 +32,10 @@ Complete the blank fields after recording and uploading. Every repository/docume
 | --- | --- | --- |
 | Video 1 | Pre-run prediction / changed-input record | **ADD MM:SS** |
 | Video 1 | Purdue AI output and validation decision | **ADD MM:SS** |
-| Video 2 | Local app starts and dashboard runs | **ADD MM:SS** |
-| Video 2 | Scenario test and limitation | **ADD MM:SS** |
-| Video 3 | Live dashboard demo at opening | **ADD MM:SS** |
-| Video 3 | Recommendation, reversal triggers, and committee ask | **ADD MM:SS** |
+| Video 2 | Local app starts and dashboard runs | **00:30** |
+| Video 2 | Scenario test and limitation | **01:47** scenario test; **04:34** limitation |
+| Video 3 | Live dashboard demo at opening | **00:22** |
+| Video 3 | Recommendation, reversal triggers, and committee ask | **00:43** recommendation; **03:50** reversal triggers; **04:19** committee ask |
 
 ## Final Brightspace attachments
 
