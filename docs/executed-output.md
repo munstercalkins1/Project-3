@@ -13,3 +13,5 @@
 | System status | Revise — defensive allocation only |
 
 The result follows the documented `scenario_result` formula in `app.py`. It matches the changed-input record in `docs/locked-changed-input-record.md`. Re-run the local application and capture the browser output before final submission so the visible result and this report remain consistent.
+
+![Dashboard stress-test output: consumer spending -10%, inflation 0%, Walmart score 79, Target score 63, and Revise status.](dashboard-stress-test.png)
