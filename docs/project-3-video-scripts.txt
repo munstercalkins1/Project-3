@@ -1,0 +1,65 @@
+PROJECT 3 VIDEO SCRIPTS
+
+VIDEO 1 — PREDICTION AND AI CHECK
+
+AI was used for documented risk-text review and development support. The analysis and decision are mine. This is educational work, not investment advice.
+
+My project asks: if consumer spending weakens, should a retail allocation favor Walmart, Target, or neither?
+
+Before running the stress test, I predicted that both companies could be affected, but that Target might be affected more because it has greater exposure to discretionary purchases.
+
+In the dashboard, I changed consumer spending from zero percent to negative ten percent and kept inflation at zero. The result was a Walmart score of 79 out of 100 and a Target score of 63 out of 100. The model produced a 70 percent Walmart allocation and a 30 percent Target allocation. The status changed to “Revise — defensive allocation only.”
+
+This result supported the direction of my prediction. Walmart remained the more defensive choice in this scenario, but the dashboard did not treat the result as a blind approval.
+
+I also used Purdue GenAI Studio to review a short Target operating-cash-flow excerpt. The prompt required the AI to use only the supplied excerpt, quote support, flag uncertainty, avoid invented numbers, and avoid investment advice.
+
+The AI correctly said that the excerpt did not support claims about consumer demand, inventory, costs, or supply-chain risk. I accepted that response because it did not invent an explanation for the change in operating cash flow.
+
+The main limitation is that this dashboard uses transparent classroom assumptions. It is decision support for an educational project, not a forecast or investment recommendation.
+
+
+VIDEO 2 — CODE WALKTHROUGH
+
+AI was used for documented risk-text review and development support. The analysis and decision are mine. This is educational work, not investment advice.
+
+This is the Retail Resilience Dashboard codebase. The decision question is whether weaker consumer spending should cause a committee to favor Walmart, Target, or neither. The README explains how to install Flask, start the application, and open the dashboard locally. It also identifies the financial-source documentation, the decision memo, the changed-input record, and the AI-validation record.
+
+The main backend file is app.py. The key function is scenario_result. It takes two shared scenario inputs: consumer-spending change and inflation shock. The same inputs affect both companies, but they use different visible sensitivity coefficients. That is important because a comparison should not give one company an unexplained advantage. The scores are also bounded, so extreme slider values cannot create impossible display results.
+
+The score difference determines the suggested allocation. A higher relative Walmart score increases the Walmart weight, while the Target weight is always the remainder of the portfolio. The application also labels severe conditions as a stress case. A decline in consumer spending of ten percent or more, or an inflation shock of ten percent or more, changes the status from Approve to Revise.
+
+In the live dashboard, the base case starts with zero percent consumer-spending change and zero percent inflation shock. When I move consumer spending from zero to negative ten percent, Walmart’s score falls to 79 and Target’s falls to 63. The allocation changes to 70 percent Walmart and 30 percent Target, and the system status becomes “Revise — defensive allocation only.” This is a visible cross-component test: one shared economic input changes both company outputs and the final committee decision.
+
+I also documented this changed-input test before relying on the result. The locked record shows the original input of zero percent, the new input of negative ten percent, my pre-run prediction that Target could be affected more, and the observed 79, 63, and 70 percent / 30 percent output. The prediction was recorded before the result, so the test is evidence of how the prototype behaves rather than a story written after seeing the answer.
+
+The dashboard interface is in dist/index.html. It presents the company scorecards, the finance comparison, the scenario sliders, the allocation output, and the AI risk-review workspace. The user can see the current inputs, the company scores, and the decision at the same time. That makes the result easier to challenge and explain than a black-box output.
+
+The data-sources document identifies the company financial information used as the baseline. It includes revenue growth, operating margin, operating cash flow, and debt relative to operating cash flow. The figures have an as-of basis and links to Walmart and Target primary company sources. These baseline figures help explain why Walmart receives the more defensive score in the selected stress case, while Target receives credit for its higher operating margin.
+
+The AI component is intentionally narrow. The guarded_prompt function creates a Purdue GenAI Studio prompt only after the user supplies a short, cited excerpt. The prompt asks for evidence-supported claims, quoted support, and uncertainty. It explicitly forbids invented estimates and investment advice. The user must then preserve the AI output and state whether it was accepted, corrected, qualified, or rejected. In the completed example, the AI correctly refused to infer a business cause from a narrow operating-cash-flow comparison.
+
+The main limitation is that the scenario coefficients are transparent classroom assumptions. They are not statistically estimated relationships, they do not produce a stock-price target, and they should not be treated as a guarantee about future performance. This is an educational decision-support prototype. Its value is that it makes the inputs, the assumptions, the output, and the limits visible for committee discussion.
+
+
+VIDEO 3 — COMMITTEE PRESENTATION
+
+AI was used for documented risk-text review and development support. The analysis and decision are mine. This is educational work, not investment advice.
+
+This is the live Retail Resilience Dashboard. I have set consumer spending to negative ten percent and inflation to zero. I am starting with the live stress output because the committee should see the system operate before hearing the recommendation.
+
+My recommendation is “Revise — defensive allocation only.” In this stress case, the model assigns 70 percent to Walmart and 30 percent to Target. This is not a recommendation to blindly purchase either stock. It is a classroom decision-support result that requires committee review, stated assumptions, and continued monitoring.
+
+The financial evidence favors Walmart’s defensive profile in this particular stress case. Walmart has stronger revenue growth, lower debt relative to operating cash flow, and a business mix that is more connected to necessities. Target has a higher operating margin, and the model recognizes that strength. However, Target has greater discretionary-sales exposure, which makes it more sensitive to weaker consumer spending under the stated assumptions.
+
+The dashboard does not hide those facts inside one score. The finance comparison displays revenue growth, operating margin, debt relative to operating cash flow, discretionary-sales exposure, and the illustrative valuation score. The data-sources document gives the underlying company sources and calculations. These measures support a discussion; they do not, by themselves, prove that either company must be bought or sold.
+
+The shared consumer-spending input affects both companies. Under the negative ten percent stress case, Walmart receives a score of 79 and Target receives a score of 63. That difference creates the 70 percent Walmart and 30 percent Target allocation. The status changes to Revise because a sharp decline in spending is a condition where a committee should become more cautious, even when one company remains relatively more defensive.
+
+The dashboard also allows the committee to consider an inflation shock. The point is not to search for the most favorable answer. The point is to make one change at a time, see how both companies respond, and ask whether the conclusion remains reasonable. If a different reasonable assumption changes the decision materially, that is useful information for the committee rather than a reason to hide the result.
+
+The system cannot establish a stock price target, guarantee future consumer spending, or prove a causal forecast from one scenario. The coefficients are classroom assumptions and must be tested with stronger evidence before real-world use. The dashboard also does not replace detailed diligence on valuation, management strategy, or macroeconomic conditions.
+
+I would reconsider this view if Walmart’s operating margin or operating cash flow deteriorated materially, if Target’s discretionary-sales recovery became stronger than the assumptions in this model, or if updated source data shows that the current baseline is no longer representative. Those are reversal triggers: conditions that would cause the committee to revisit the model and rerun the analysis rather than defend the current output automatically.
+
+My committee ask is to approve this dashboard only as educational decision support, with the stated sources, limitations, and monitoring triggers clearly understood. The next step would be to refresh the inputs with current, cited evidence, test reasonable sensitivities, and bring the revised output back for review. That is a more disciplined use of a financial-analysis system than treating one scenario as a final investment decision.

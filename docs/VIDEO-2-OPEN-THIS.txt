@@ -1,0 +1,81 @@
+PROJECT 3 — VIDEO 2 RECORDING REFERENCE
+
+Keep this Notepad file open while you record. Your webcam must be visible.
+
+WHAT TO SHOW
+1. This file briefly, as you introduce the codebase.
+2. The live dashboard at http://127.0.0.1:5000/.
+3. In the dashboard, move consumer spending from 0% to -10% while inflation stays at 0%.
+4. Return to this file as you explain the code and source data below.
+
+OPENING SCRIPT
+
+AI was used for documented risk-text review and development support. The analysis and decision are mine. This is educational work, not investment advice.
+
+This is the Retail Resilience Dashboard codebase. The decision question is whether weaker consumer spending should cause a committee to favor Walmart, Target, or neither. The project includes a runnable application, cited company data, a changed-input record, and an AI-validation record.
+
+BACKEND LOGIC — app.py
+
+The main backend function is scenario_result. It takes two shared scenario inputs: consumer-spending change and inflation shock. The same inputs affect both companies, but the coefficients are different and visible. The score difference determines the suggested allocation. Severe inputs change the status from Approve to Revise.
+
+Important code logic:
+
+    walmart_score = round_for_display(max(42, min(92, 82 + spending_change * 0.35 - inflation_shock * 0.42)))
+    target_score = round_for_display(max(34, min(88, 70 + spending_change * 0.75 - inflation_shock * 0.62)))
+    walmart_weight = round_for_display(max(25, min(85, 50 + (walmart_score - target_score) * 1.25)))
+    target_weight = 100 - walmart_weight
+    stressed = spending_change <= -10 or inflation_shock >= 10
+
+Say:
+
+The score formulas are bounded, so extreme slider values cannot create impossible display results. Walmart’s allocation is based on the difference between the two scores, and Target receives the remaining portfolio weight.
+
+LIVE DASHBOARD TEST
+
+Start with consumer spending at 0% and inflation at 0%. Then move consumer spending to -10% and keep inflation at 0%.
+
+Say:
+
+This is a visible cross-component test. One shared economic input changes both company scores and the final committee decision. Under the negative ten percent spending scenario, Walmart’s score is 79 and Target’s is 63. The suggested allocation is 70 percent Walmart and 30 percent Target, and the system status becomes Revise — defensive allocation only.
+
+CHANGED-INPUT RECORD
+
+Show locked-changed-input-record.md briefly.
+
+Say:
+
+I documented this changed-input test before relying on the result. The locked record shows the original input of zero percent, the new input of negative ten percent, my pre-run prediction that Target could be affected more, and the observed 79, 63, and 70 percent / 30 percent output. The prediction was recorded before the result, so the test shows how the prototype behaves rather than a story written after seeing the answer.
+
+INTERFACE — dist/index.html
+
+Say:
+
+The dashboard interface displays company scorecards, the finance comparison, the scenario sliders, the allocation output, and the AI risk-review workspace. The user can see the inputs, company scores, and decision at the same time. This makes the output easier to explain and challenge than a black-box result.
+
+DATA SOURCES
+
+Baseline company data uses fiscal years ended January 31, 2026.
+
+Metric                         Walmart       Target
+Revenue growth                 4.7%          -1.7%
+Operating margin               4.18%         4.88%
+Operating cash flow            $41.6B        $6.562B
+Debt / operating cash flow     1.24x         2.19x
+
+Say:
+
+The baseline comes from company-reported Walmart and Target sources. The measures include revenue growth, operating margin, operating cash flow, and debt relative to operating cash flow. Walmart has stronger revenue growth and lower debt relative to operating cash flow. Target has the higher operating margin. These facts support a discussion, but they do not automatically prove a buy decision.
+
+AI GUARD — app.py
+
+Important prompt rule:
+
+Analyze only the supplied excerpt. Quote supporting phrases, flag uncertainty, do not estimate numbers, and do not offer investment advice.
+
+Say:
+
+The AI component is intentionally narrow. It only analyzes a short, cited source excerpt. It must use evidence, quote support, flag uncertainty, and avoid invented estimates or investment advice. The user records whether the output was accepted, corrected, qualified, or rejected. In the completed check, the AI correctly refused to infer a business cause from a narrow operating-cash-flow comparison.
+
+CLOSING SCRIPT
+
+The main limitation is that the scenario coefficients are transparent classroom assumptions. They are not statistically estimated relationships, they do not produce a stock-price target, and they do not guarantee future performance. This is an educational decision-support prototype that makes the inputs, assumptions, output, and limits visible for committee discussion.
