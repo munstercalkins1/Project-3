@@ -16,7 +16,7 @@ Complete the blank fields after recording and uploading. Every repository/docume
 | Video 1 transcript | `docs/transcript-video-1.txt` | Record this script verbatim or correct it to match the final recording. |
 | Video 2 | https://www.youtube.com/watch?v=sihaPLELkgs | Title: **ADD TITLE**; actual duration: **ADD MM:SS**; max 10:00. |
 | Video 2 transcript | `docs/transcript-video-2.txt` | Record this script verbatim or correct it to match the final recording. |
-| Video 3 | **ADD YOUTUBE LINK** | Title: **ADD TITLE**; actual duration: **ADD MM:SS**; opens with live demo; max 8:00. |
+| Video 3 | https://www.youtube.com/watch?v=6o5aN0yhWn0 | Title: **ADD TITLE**; actual duration: **ADD MM:SS**; opens with live demo; max 8:00. |
 | Video 3 transcript | `docs/transcript-video-3.txt` | Record this script verbatim or correct it to match the final recording. |
 | Optional deployed-output URL | https://retail-resilience-dashboard-fin390.greatloon.chatgpt.site | Private course prototype; confirm required access before submitting. |
 
