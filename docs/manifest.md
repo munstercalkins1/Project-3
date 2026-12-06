@@ -4,7 +4,7 @@ Complete the blank fields after recording and uploading. Every repository/docume
 
 | Item | Link / status | Notes |
 | --- | --- | --- |
-| GitHub repository | **ADD GITHUB URL** | Grant instructional-team access if private; confirm access below. |
+| GitHub repository | https://github.com/munstercalkins1/Project-3 | Public repository; instructional-team access is available without an invitation. |
 | README | `README.md` | Includes setup/run instructions and repository map. |
 | Visible executed output | `docs/executed-output.md` | Also add a dashboard screenshot showing inputs, as-of date, and output. |
 | Decision memo | `docs/decision-memo.md` | Attach same Markdown file in Brightspace. |
