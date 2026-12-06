@@ -14,9 +14,9 @@ Complete the blank fields after recording and uploading. Every repository/docume
 | AI component pointer | `app.py` → `guarded_prompt` and `/api/ai-risk` | Validation: `docs/validation-and-ai-use.md`. |
 | Video 1 | https://www.youtube.com/watch?v=CZo7OPcghqI | Title: **Retail Resilience — Prediction and AI Check**; actual duration: **02:22**; max 6:00. |
 | Video 1 transcript | `docs/transcript-video-1.txt` | Record this script verbatim or correct it to match the final recording. |
-| Video 2 | https://www.youtube.com/watch?v=sihaPLELkgs | Title: **ADD TITLE**; actual duration: **ADD MM:SS**; max 10:00. |
+| Video 2 | https://www.youtube.com/watch?v=sihaPLELkgs | Title: **Project 3 Video 2**; actual duration: **05:04**; max 10:00. |
 | Video 2 transcript | `docs/transcript-video-2.txt` | Record this script verbatim or correct it to match the final recording. |
-| Video 3 | https://www.youtube.com/watch?v=6o5aN0yhWn0 | Title: **ADD TITLE**; actual duration: **ADD MM:SS**; opens with live demo; max 8:00. |
+| Video 3 | https://www.youtube.com/watch?v=6o5aN0yhWn0 | Title: **Project 3 Video 3**; actual duration: **04:52**; opens with live demo; max 8:00. |
 | Video 3 transcript | `docs/transcript-video-3.txt` | Record this script verbatim or correct it to match the final recording. |
 | Optional deployed-output URL | https://retail-resilience-dashboard-fin390.greatloon.chatgpt.site | Private course prototype; confirm required access before submitting. |
 
