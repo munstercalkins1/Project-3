@@ -12,6 +12,10 @@ Approve the dashboard for **educational decision support only**, subject to the 
 
 The system connects corporate-finance evidence (revenue growth, operating margin, debt, and operating cash flow) to an investment allocation decision between Walmart and Target. Its material shared input is consumer spending: changing the assumption adjusts company scores and the proposed allocation.
 
+## Reuse disclosure
+
+This capstone reuses and adapts the Project 2 portfolio-model workflow for scenario-driven allocation and changed-input validation. The earlier asset-allocation setting is adapted here to a Walmart–Target retail comparison, with cited company financial data, a Purdue AI risk-review guard, and a committee-level recommendation.
+
 ## Baseline evidence
 
 See `docs/data-sources.md`. The baseline uses fiscal periods ended January 31, 2026. Walmart reported stronger revenue growth and a lower debt-to-operating-cash-flow ratio; Target reported the higher operating margin. These facts do not by themselves establish a buy recommendation.

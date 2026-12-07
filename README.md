@@ -10,6 +10,10 @@ FIN 390 capstone prototype comparing Walmart (WMT) and Target (TGT) under a cons
 
 The intended user is a buy-side investment committee. The system asks whether a committee should approve, revise, defer, or reject a defensive retail allocation, and whether the allocation should favor Walmart, Target, or neither.
 
+## Reuse disclosure
+
+This capstone reuses and adapts the Project 2 portfolio-model workflow for scenario-driven allocation and changed-input validation. It replaces the earlier asset-allocation setting with a Walmart–Target retail comparison, adds cited company financial data, a Purdue AI risk-review guard, and a committee-level recommendation.
+
 ## What the system does
 
 1. Displays cited baseline financial data for Walmart and Target.
