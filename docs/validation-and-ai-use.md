@@ -1,6 +1,6 @@
 # Validation and AI Use Record
 
-**As-of boundary:** Baseline company data uses fiscal years ended January 31, 2026. The source and interaction evidence below are frozen as recorded on December 3, 2026; see `docs/data-sources.md` for the full source list.
+**As-of boundary:** Baseline company data uses fiscal years ended January 31, 2026. The source evidence is dated December 3, 2026 and the Purdue interaction evidence is dated December 6, 2026; see `docs/data-sources.md` for the full source list.
 
 ## AI component
 
