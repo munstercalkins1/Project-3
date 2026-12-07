@@ -7,6 +7,7 @@ Complete the blank fields after recording and uploading. Every repository/docume
 | GitHub repository | [Project-3 repository](https://github.com/munstercalkins1/Project-3) | Public repository; instructional-team access is available without an invitation. |
 | README | [README.md](https://github.com/munstercalkins1/Project-3/blob/main/README.md) | Includes setup/run instructions and repository map. |
 | Visible executed output | [docs/executed-output.md](https://github.com/munstercalkins1/Project-3/blob/main/docs/executed-output.md) | Includes the dashboard screenshot showing inputs and output. |
+| Cold-run record | [docs/cold-run-record.md](https://github.com/munstercalkins1/Project-3/blob/main/docs/cold-run-record.md) | First setup failure, resolution, successful checks, and limitation. |
 | Decision memo | [docs/decision-memo.md](https://github.com/munstercalkins1/Project-3/blob/main/docs/decision-memo.md) | Attach same Markdown file in Brightspace. |
 | Validation and AI use | [docs/validation-and-ai-use.md](https://github.com/munstercalkins1/Project-3/blob/main/docs/validation-and-ai-use.md) | Attach same Markdown file in Brightspace. |
 | Locked changed-input record | [docs/locked-changed-input-record.md](https://github.com/munstercalkins1/Project-3/blob/main/docs/locked-changed-input-record.md) | Included in validation evidence. |
