@@ -1,12 +1,14 @@
 # Retail Resilience Committee Memo
 
-**AI announcement:** AI was used for documented risk-text review and development support. The analysis and decision are mine.
+**AI announcement:** I used Purdue GenAI Studio (gemma4:26b-a4b) for guarded source-text risk review and OpenAI Codex for development support. I made the analysis and decision.
 
 **Education, not investment advice.**
 
 ## Decision requested
 
-Approve the dashboard for **educational decision support only**, subject to the model limitations and monitoring triggers below. The current prototype favors Walmart over Target in the consumer-spending stress scenario; it does not make a personalized investment recommendation.
+**Action:** Revise the retail allocation under the -10% consumer-spending stress case to 70% Walmart and 30% Target. This is conditional on the cited baseline remaining current and on no material deterioration in Walmart's margins or operating cash flow.
+
+**System-use decision:** Approve the dashboard for **educational decision support only**, not for an investable or personalized recommendation. The current prototype favors Walmart over Target in the consumer-spending stress scenario; it does not make a personalized investment recommendation.
 
 ## What the system analyzes
 
@@ -33,4 +35,4 @@ When consumer spending falls 10% and inflation remains unchanged, the prototype 
 
 ## AI disclosure
 
-AI is used only to assist documented risk-text review. The analysis and final decision are the student's. Education, not investment advice.
+I used Purdue GenAI Studio only for documented risk-text review and OpenAI Codex for development support. I made the analysis and final decision. Education, not investment advice.

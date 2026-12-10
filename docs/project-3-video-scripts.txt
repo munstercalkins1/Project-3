@@ -2,9 +2,9 @@ PROJECT 3 VIDEO SCRIPTS
 
 VIDEO 1 — PREDICTION AND AI CHECK
 
-AI was used for documented risk-text review and development support. The analysis and decision are mine. This is educational work, not investment advice.
+I used Purdue GenAI Studio for guarded source-text risk review and OpenAI Codex for development support. I made the analysis and decision. This is educational work, not investment advice.
 
-My project asks: if consumer spending weakens, should a retail allocation favor Walmart, Target, or neither?
+My project asks: if consumer spending weakens, should a retail allocation favor Walmart, Target, or neither? I changed the earlier Project 2 asset-allocation workflow into a two-company retail comparison, while keeping the scenario-driven allocation and changed-input validation process.
 
 Before running the stress test, I predicted that both companies could be affected, but that Target might be affected more because it has greater exposure to discretionary purchases.
 
@@ -21,7 +21,7 @@ The main limitation is that this dashboard uses transparent classroom assumption
 
 VIDEO 2 — CODE WALKTHROUGH
 
-AI was used for documented risk-text review and development support. The analysis and decision are mine. This is educational work, not investment advice.
+I used Purdue GenAI Studio for guarded source-text risk review and OpenAI Codex for development support. I made the analysis and decision. This is educational work, not investment advice.
 
 This is the Retail Resilience Dashboard codebase. The decision question is whether weaker consumer spending should cause a committee to favor Walmart, Target, or neither. The README explains how to install Flask, start the application, and open the dashboard locally. It also identifies the financial-source documentation, the decision memo, the changed-input record, and the AI-validation record.
 
@@ -44,7 +44,7 @@ The main limitation is that the scenario coefficients are transparent classroom 
 
 VIDEO 3 — COMMITTEE PRESENTATION
 
-AI was used for documented risk-text review and development support. The analysis and decision are mine. This is educational work, not investment advice.
+I used Purdue GenAI Studio for guarded source-text risk review and OpenAI Codex for development support. I made the analysis and decision. This is educational work, not investment advice.
 
 This is the live Retail Resilience Dashboard. I have set consumer spending to negative ten percent and inflation to zero. I am starting with the live stress output because the committee should see the system operate before hearing the recommendation.
 

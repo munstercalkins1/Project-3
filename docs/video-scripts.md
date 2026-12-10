@@ -1,6 +1,6 @@
 # Video Recording Guides
 
-Keep a small webcam view on screen. Open with the required AI disclosure: “AI was used for documented risk-text review and development support. The analysis and decision are mine. This is education, not investment advice.”
+Keep a small webcam view on screen. Open with the required AI disclosure: “I used Purdue GenAI Studio for guarded source-text risk review and OpenAI Codex for development support. I made the analysis and decision. This is education, not investment advice.”
 
 ## Video 1 — Research evolution and AI-output check (maximum 6 minutes)
 

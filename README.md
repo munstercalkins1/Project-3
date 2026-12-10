@@ -1,6 +1,6 @@
 # Retail Resilience Dashboard
 
-**AI announcement:** AI was used for documented risk-text review and development support. The analysis and decision are mine.
+**AI announcement:** I used Purdue GenAI Studio (gemma4:26b-a4b) for guarded source-text risk review and OpenAI Codex for development support. I made the analysis and decision.
 
 **Education, not investment advice.**
 
@@ -52,4 +52,4 @@ The baseline uses company-reported fiscal periods ended January 31, 2026. The sc
 
 ## AI use
 
-The app supports the course’s manual Purdue GenAI Studio protocol when a live API is not configured: preserve the exact prompt, the pasted AI output, and the student’s validation decision. No keys, passwords, or private data are committed. See `docs/validation-and-ai-use.md`.
+The app supports the course’s manual Purdue GenAI Studio protocol when a live API is not configured: preserve the exact prompt, the pasted AI output, and my validation decision. No keys, passwords, or private data are committed. See `docs/validation-and-ai-use.md`.

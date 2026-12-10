@@ -1,4 +1,4 @@
-AI was used for documented risk-text review and development support. The analysis and decision are mine. This is education, not investment advice.
+I used Purdue GenAI Studio for guarded source-text risk review and OpenAI Codex for development support. I made the analysis and decision. This is education, not investment advice.
 
 I am opening the Retail Resilience Dashboard live. The decision is whether a committee should approve a Walmart and Target retail allocation under weaker consumer spending.
 

@@ -46,3 +46,11 @@ The consumer-spending test is recorded in `docs/locked-changed-input-record.md`.
 > Based on the excerpt provided, no claims can be made regarding consumer demand, inventory, costs, or supply-chain risk. The text contains only a comparison of operating cash flows between 2025 and 2024.
 
 **Validation decision: accepted.** The output is appropriately limited to the evidence supplied. It does not make an unsupported explanation for the decline in operating cash flow, estimate any values, or make an investment recommendation. This review demonstrates the guard working as intended: when the source cannot support a requested risk claim, the system identifies that limitation rather than inventing one.
+
+## Reflection and edge-case checks
+
+**What the AI did well:** The Purdue output stayed within the provided excerpt, identified that no listed risk claim was supportable, and avoided an invented causal explanation or investment recommendation.
+
+**Where the AI was limited:** The model could assess only the short excerpt supplied. It could not determine why operating cash flow changed, whether the change was material to valuation, or whether an allocation should change. Those judgments remained mine and required the cited company data and scenario analysis.
+
+**Edge-case checks:** The local application rejects a missing AI excerpt with a 400 error and rejects nonnumeric scenario inputs with a 400 error. The cold-run record also confirms that the base and -10% spending scenarios returned the documented results. These checks are documented in `docs/cold-run-record.md`.

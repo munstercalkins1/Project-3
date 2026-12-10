@@ -1,6 +1,6 @@
 # I Built a Retail Resilience Dashboard to Test Walmart vs. Target
 
-**AI announcement:** AI was used for documented risk-text review and development support. The analysis and decision are mine.
+**AI announcement:** I used Purdue GenAI Studio (gemma4:26b-a4b) for guarded source-text risk review and OpenAI Codex for development support. I made the analysis and decision.
 
 **Education, not investment advice.**
 
@@ -20,4 +20,4 @@ The most useful part of building this system was learning that an investment con
 
 The next step is to keep improving the evidence. The current model uses transparent classroom coefficients rather than an estimated forecasting model, so those sensitivities should be tested and refined. Still, the prototype already demonstrates the core connection I wanted to build: a company-level financial shock should flow through to an investment-level decision. That is a more useful question than asking which brand someone likes better.
 
-AI was used only for documented risk-text review and development support. The analysis and decision are mine. This is educational material, not investment advice.
+I used Purdue GenAI Studio only for documented risk-text review and OpenAI Codex for development support. I made the analysis and decision. This is educational material, not investment advice.

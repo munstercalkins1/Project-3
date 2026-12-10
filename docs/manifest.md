@@ -23,9 +23,9 @@ Complete the blank fields after recording and uploading. Every repository/docume
 
 ## Access confirmation
 
-- [ ] Repository is public **or** the instructional team has been granted access.
-- [ ] Each YouTube video is Unlisted or Public, never Private, and opens while logged out.
-- [ ] The deployed-output link opens for the instructional team, or the visible executed-output report and screenshot are in the repository.
+- [x] Repository is public; instructional-team access does not require an invitation.
+- [x] Each YouTube video is Public and was retrievable without account credentials on December 6, 2026.
+- [x] The visible executed-output report and dashboard screenshot are in the repository.
 
 ## Video timestamp index
 

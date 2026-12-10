@@ -1,6 +1,6 @@
-AI was used for documented risk-text review and development support. The analysis and decision are mine. This is education, not investment advice.
+I used Purdue GenAI Studio for guarded source-text risk review and OpenAI Codex for development support. I made the analysis and decision. This is education, not investment advice.
 
-This project asks: if consumer spending weakens, should a retail allocation favor Walmart, Target, or neither? Before the stress test, I predicted that both companies could be affected, but Target might be affected more because it has more exposure to nonessential purchases.
+This project asks: if consumer spending weakens, should a retail allocation favor Walmart, Target, or neither? I changed the earlier Project 2 asset-allocation workflow into a two-company retail comparison, while keeping the scenario-driven allocation and changed-input validation process. Before the stress test, I predicted that both companies could be affected, but Target might be affected more because it has more exposure to nonessential purchases.
 
 I recorded that prediction before the run. I then changed consumer spending from zero percent to negative ten percent and held inflation at zero. The result was a Walmart score of 79, a Target score of 63, and a proposed allocation of 70 percent Walmart and 30 percent Target. The system status was revise, defensive allocation only. This supported the direction of my prediction, but it is a classroom prototype rather than a forecast.
 

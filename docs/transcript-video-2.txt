@@ -1,4 +1,4 @@
-AI was used for documented risk-text review and development support. The analysis and decision are mine. This is education, not investment advice.
+I used Purdue GenAI Studio for guarded source-text risk review and OpenAI Codex for development support. I made the analysis and decision. This is education, not investment advice.
 
 This is the Retail Resilience Dashboard codebase. The README explains the decision question, how to run the Python application, the repository map, data sources, and limitations. I start the application with python app.py and open the local address shown in the terminal.
 
